@@ -1,0 +1,6 @@
+# Editor swap and OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

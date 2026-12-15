@@ -1,17 +1,22 @@
-# Tyrelle Trerise | Cloud Engineer Portfolio
+# Tyrelle Trerise | Cloud Projects
 
-This repository hosts my personal cloud engineer portfolio website, showcasing my projects, certifications, and expertise in cloud architecture and automation.
+The GitHub Pages site that collects my AWS projects in one place, with architecture diagrams and links to each repository.
 
-**View the live portfolio here:** [https://TjTrerise.github.io/TTrerise.io/](https://TjTrerise.github.io/TTrerise.io/)
+- **Projects page:** [tjtrerise.github.io/TTrerise.io](https://tjtrerise.github.io/TTrerise.io/)
+- **Main portfolio:** [tjtrerise.com](https://tjtrerise.com)
 
-My portfolio is designed to highlight my journey into the cloud space, emphasizing my ability to manually create and understand cloud architectures, as well as my drive to automate these processes. It aims to display my aspiration to improve and build infrastructure at a global level.
+Each project is built by hand first, to understand how the services fit together, then rebuilt as reusable CloudFormation and, for the portfolio itself, delivered through a CodePipeline CI/CD pipeline.
 
-## Technologies Used (for this website)
+## Built with
 
-* HTML5
-* Tailwind CSS
-* GitHub Pages
+- HTML and CSS, with no framework or build step
+- The same colour scheme and Inter typeface as the main portfolio
+- GitHub Pages
 
----
+## Layout
 
-© 2025 Tyrelle Trerise.
+```
+index.html                     The page
+docs/images/                   Background and headshot
+docs/architectural-diagrams/   Project diagrams (full size and thumbnails)
+```
